@@ -17,6 +17,15 @@ Traductor Inglés-Español basado en la arquitectura de un transformador. Este m
    The Transformer - model architecture
 </p>
 
+## Servidor local
+
+Para iniciar la API y recibir solicitudes de traducción en `/translate`:
+
+```bash
+python -m uvicorn server:app --app-dir NN --host 127.0.0.1 --port 8000 --reload
+```
+
+
 <h2>Referencias</h2>
 <a href="https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf" target="_blank"> 
 Attention is All you Need (2017)
@@ -25,11 +34,3 @@ Attention is All you Need (2017)
 <a href="https://github.com/JACantoral/DL_fundamentals" target="_blank">
 DL Fundamentals
 </a>
-
-## Servidor local
-
-Para iniciar la API y recibir solicitudes de traducción en `/translate`:
-
-```bash
-python -m uvicorn server:app --app-dir NN --host 127.0.0.1 --port 8000 --reload
-```
